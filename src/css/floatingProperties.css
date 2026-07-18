@@ -1,0 +1,517 @@
+/*==================================================
+FLOATING PROPERTIES
+==================================================*/
+
+.floating-properties{
+
+    position:absolute;
+
+    width:100%;
+
+    height:230px;
+
+    background:#10161d;
+
+    border:1px solid #313b46;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.45);
+
+    backdrop-filter:blur(18px);
+
+    z-index:60;
+
+    transform:none;
+
+    transition:
+        left .08s linear,
+        top .08s linear,
+        width .20s,
+        height .20s,
+        transform .20s;
+
+    user-select:none;
+
+}
+
+/*==================================================
+HEADER
+==================================================*/
+
+.floating-properties-header{
+
+    height:30px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 10px;
+
+    background:#0d1218;
+
+    border-bottom:1px solid #252f39;
+
+    cursor:move;
+
+}
+
+/*==================================================
+MENU
+==================================================*/
+
+.properties-tabs{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.prop-tab{
+
+    border:none;
+
+    background:none;
+
+    color:#b5bbc4;
+
+    font-size:10px;
+
+    font-weight:400;
+
+    cursor:pointer;
+
+    height:30px;
+
+    padding:20;
+
+    transition:.20s;
+    border-radius: 9px;
+
+    border-bottom:3px solid transparent;
+
+}
+
+.prop-tab:hover{
+
+    color:#ffffff;
+
+}
+
+.prop-tab.active{
+
+    color:#d8ff23;
+
+    border-color:#c8ff18;
+
+}
+
+/*==================================================
+ACCIONES
+==================================================*/
+
+.properties-actions{
+
+    display:flex;
+
+    align-items: flex-end;
+ 
+    gap:8px;
+
+}
+
+/*==================================================
+BUSCADOR
+==================================================*/
+
+.properties-search{
+
+    width:135px;
+
+    height:28px;
+
+    background:#131b23;
+
+    border:1px solid #28313c;
+
+    border-radius:11px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 5px;
+
+    gap:2px;
+
+}
+
+.properties-search i{
+
+    color:#7e8b97;
+
+}
+
+.properties-search input{
+
+    flex:1;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:rgb(151, 164, 156);
+
+    font-size:12px;
+
+}
+
+.properties-search input::placeholder{
+
+    color:#6f7a84;
+
+}
+
+/*==================================================
+CONTENIDO
+==================================================*/
+
+.properties-content{
+
+    height:calc(100% - 40px);
+
+    padding:10px;
+
+    overflow:hidden;
+
+}
+
+/*==================================================
+GRID
+==================================================*/
+
+.properties-grid{
+
+    height:100%;
+
+    display:grid;
+
+    grid-template-columns:repeat(7,80px);
+
+    justify-content:space-between;
+
+    align-content:start;
+
+    gap:10px 0px;
+
+    overflow-y:auto;
+
+    overflow-x:hidden;
+
+    padding-right:4px;
+     
+ 
+}
+
+/* Scroll */
+
+.properties-grid::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.properties-grid::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+.properties-grid::-webkit-scrollbar-thumb{
+
+    background:#394552;
+
+    border-radius:20px;
+
+}
+
+.properties-grid::-webkit-scrollbar-thumb:hover{
+
+    background:#4b5968;
+
+}
+
+/*==================================================
+CARD
+==================================================*/
+
+.property-card{
+
+    width:80px;
+
+    height:80px;
+
+    background:#171f28;
+
+    border:1px solid #2d3844;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.18s;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:flex-start;
+
+    overflow:hidden;
+
+    position:relative;
+
+    box-sizing:border-box;
+
+    padding:5px;
+
+}
+
+.property-card:hover{
+
+    border-color:#c8ff18;
+
+    transform:translateY(-2px);
+
+}
+
+.property-card.active{
+
+    border:2px solid #c8ff18;
+
+}
+
+.property-card img{
+
+    width:100%;
+
+    height:58px;
+
+    object-fit:contain;
+
+    pointer-events:none;
+
+    user-select:none;
+
+}
+
+.property-card span{
+
+    margin-top:0px;
+
+    width:100%;
+
+    text-align:center;
+
+    color:#ffffff;
+
+    font-size:11px;
+
+    font-weight:600;
+
+    line-height:12px;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+}
+
+.property-card .favorite{
+
+    position:absolute;
+
+    top:5px;
+
+    right:5px;
+
+    width:14px;
+
+    height:14px;
+
+    border-radius:50%;
+
+    background:#151d10;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#d8ff23;
+
+    font-size:8px;
+
+}
+
+
+
+/*==================================================
+MINIMIZADA
+==================================================*/
+
+.floating-properties.minimized{
+
+    width:65px;
+
+    height:65px;
+
+    overflow:hidden;
+
+}
+
+/*------------------------------------
+HEADER
+------------------------------------*/
+
+.floating-properties.minimized
+.floating-properties-header{
+
+    height:40px;
+
+    padding:0;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-bottom:1px solid #27323d;
+
+}
+
+/*------------------------------------
+OCULTAR CONTENIDO
+------------------------------------*/
+
+.floating-properties.minimized
+.properties-tabs{
+
+    display:none;
+
+}
+
+.floating-properties.minimized
+.properties-search{
+
+    display:none;
+
+}
+
+.floating-properties.minimized
+.properties-content{
+
+    display:none;
+
+}
+
+/*------------------------------------
+OCULTAR BOTÓN -
+------------------------------------*/
+
+.floating-properties.minimized
+.floating-toggle{
+
+    display:none;
+
+}
+
+/*------------------------------------
+LOGO PICXER
+------------------------------------*/
+
+.floating-properties-mini{
+
+    display:none;
+    transform: scale(1.5);
+
+}
+
+.floating-properties.minimized
+.floating-properties-mini{
+
+    display:flex;
+
+    width:100%;
+
+    height:62px;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#10161d;
+
+}
+
+.floating-properties-mini img{
+
+    width:42px;
+
+    height:42px;
+
+    object-fit:contain;
+
+    pointer-events:none;
+
+    user-select:none;
+
+}
+
+/*------------------------------------
+ANIMACIÓN
+------------------------------------*/
+
+.floating-properties{
+
+    transition-property: opacity;
+    transition-duration: .25s;
+    transition-timing-function: ease;
+
+}
+
+.floating-properties.minimized{
+
+    animation:propertiesPop .22s ease;
+
+}
+
+@keyframes propertiesPop{
+
+    0%{
+
+        opacity:0;
+
+    }
+
+    100%{
+
+        opacity:1;
+
+    }
+
+}

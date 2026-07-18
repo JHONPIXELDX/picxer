@@ -1,0 +1,407 @@
+/*==================================================
+COLORES BASE
+==================================================*/
+
+.colors-section{
+
+    margin-top:0px;
+    padding:5px;
+    background:#141b23;
+    border:1px solid #2a3440;
+    border-radius:12px;
+
+}
+
+.colors-section h3{
+
+    color:#fff;
+    font-size:12px;
+    font-weight:700;
+    margin-bottom:12px;
+
+}
+
+.color-list{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+
+}
+
+.color{
+
+    width:25px;
+    height:25px;
+    border-radius:50%;
+    border:2px solid transparent;
+    cursor:pointer;
+    transition:.25s;
+
+}
+
+.color:hover{
+
+    transform:scale(1.38);
+
+}
+
+.color.active{
+
+    border-color:#c8ff18;
+
+    box-shadow:
+
+    0 0 0 3px rgba(200,255,24,.15),
+
+    0 0 16px rgba(200,255,24,.55);
+
+}
+
+.rainbow{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:white;
+
+    color:#ff45a4;
+
+    font-size:18px;
+
+}
+
+
+
+/*==================================================
+PRODUCT INFO
+==================================================*/
+
+.product-info{
+
+    margin-top:5px;
+    padding:5px;
+
+    background:#141b23;
+
+    border:1px solid #2a3440;
+
+    border-radius:10px;
+
+}
+
+.product-info h3{
+
+    color:rgb(130, 240, 33);
+
+    font-size:13px;
+
+     margin:0;
+     margin-bottom: -20px;
+
+}
+
+
+
+/*----------------------------------
+CONTENIDO SUPERIOR
+-----------------------------------*/
+
+.product-preview{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:5px;
+    text-transform: uppercase;
+
+}
+
+
+
+/* Imagen */
+
+.preview-image{
+
+    width:110px;
+    margin-top: 30px;
+
+    min-width:130px;
+
+    height:180px;
+
+    border-radius:14px;
+
+    background:
+
+    radial-gradient(circle at top,
+
+    rgba(200,255,24,.18),
+
+    transparent 65%),
+
+    #1b2430;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+.preview-image img{
+
+    width:90%;
+
+    transition:.35s;
+
+}
+
+.preview-image:hover img{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* Texto */
+
+.preview-content{
+    
+
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items:flex-start;
+    gap:4px;
+    flex:1;
+    padding-top:30px;
+     
+     
+    
+
+}
+
+.preview-content h2{
+
+    color:#ffffff;
+    font-size:15px;
+    font-weight:700;
+    text-transform:uppercase;
+
+    margin:0;
+    line-height:1.1;
+
+}
+
+.preview-content p{
+
+    color:#9eb0c5;
+    font-size:13px;
+
+    margin:0;
+    line-height:1.1;
+
+}
+
+
+
+/* Botón */
+
+.design-btn{
+
+    width:max-content;
+
+    border:none;
+
+    padding:5px 5px;
+
+    border-radius:30px;
+
+    background:#c8ff18;
+
+    color:#111;
+    font-size:13px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.25s;
+
+}
+
+.design-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+
+    0 0 18px rgba(200,255,24,.45);
+
+}
+
+
+
+/*----------------------------------
+ESPECIFICACIONES
+-----------------------------------*/
+
+.product-specs{
+
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    margin-top:5px;
+    width: 100%;
+    
+    text-transform: uppercase;
+
+}
+
+.spec-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:4px 5px;
+
+    border-radius:5px;
+
+    background:#1c2631;
+
+}
+
+.spec-row span{
+
+    color:#93a2b5;
+
+    font-size:9px;
+
+    text-transform:uppercase;
+
+}
+
+.spec-row strong{
+
+    color:white;
+
+    font-size:9px;
+
+}
+
+
+
+/*==================================================
+CATALOGO
+==================================================*/
+
+.catalog-banner{
+
+    margin-top:5px;
+
+    padding:14px;
+
+    border-radius:16px;
+
+    background:#c8ff18;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    cursor:pointer;
+
+    transition:.30s;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.catalog-banner::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-100%;
+
+    top:0;
+
+    width:80px;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.35),
+
+        transparent
+
+    );
+
+    transition:.7s;
+
+}
+
+.catalog-banner:hover::before{
+
+    left:120%;
+
+}
+
+.catalog-banner:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+
+    0 0 25px rgba(200,255,24,.35);
+
+}
+
+.catalog-banner i{
+
+    font-size:42px;
+
+    color:#111;
+
+}
+
+.catalog-banner div{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.catalog-banner strong{
+
+    font-size:24px;
+
+    color:#111;
+
+}
+
+.catalog-banner span{
+
+    color:#111;
+
+    font-size:13px;
+
+}

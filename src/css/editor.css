@@ -1,0 +1,648 @@
+#editorWorkspace{
+
+    position:relative;
+
+    flex:1;
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+    background:#1f252d;
+
+}
+
+
+
+
+.workspace{
+
+    position:relative;
+
+    width:100vw;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    background:#171c22;
+
+}
+
+#leftPanel{
+
+    position:absolute;
+
+    left:10px;
+
+    top:10px;
+
+    bottom:10px;
+
+    width:460px;
+
+    background:#10151b;
+
+    border-radius:18px;
+
+    border:1px solid #3a424c;
+
+    z-index:20;
+
+    overflow:hidden;
+
+}
+
+#centerPanel{
+
+    position:absolute;
+
+    left:480px;
+
+    right:430px;
+
+    top:10px;
+
+    bottom:140px;
+
+    border-radius:18px;
+
+    background:#1f252d;
+
+    overflow:hidden;
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+#rightPanel{
+
+    position:absolute;
+
+    top:10px;
+
+    right:10px;
+
+    bottom:10px;
+
+    width:400px;
+
+    background:#10151b;
+
+    border-radius:18px;
+
+    border:1px solid #3a424c;
+
+}
+
+#bottomPanel{
+
+    position:absolute;
+
+    left:480px;
+
+    right:430px;
+
+    bottom:10px;
+
+    height:120px;
+
+    background:#10151b;
+
+    border-radius:18px;
+
+    border:1px solid #3a424c;
+
+}
+
+#threeCanvas{
+
+    width:100%;
+
+    height:100%;
+
+    display:block;
+
+}
+
+/* editor */
+
+.left-wrapper{
+
+    display:flex;
+
+    height:100%;
+
+    overflow:hidden;
+
+}
+
+.category-bar{
+
+    width:95px;
+
+    background:#151b22;
+
+    border-right:1px solid #2d343e;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    padding-top:12px;
+
+    gap:10px;
+
+}
+
+.category{
+
+    width:74px;
+
+    height:74px;
+
+    border:none;
+
+    background:transparent;
+
+    color:white;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:6px;
+
+    transition:.25s;
+
+}
+
+.category i{
+
+    font-size:24px;
+
+}
+
+.category span{
+
+    font-size:11px;
+
+}
+
+.category:hover{
+
+    background:#222b35;
+
+}
+
+.category.active{
+
+    background:#2f3944;
+
+    color:#d9ff25;
+
+}
+
+.product-area{
+
+    flex:1;
+
+    padding:18px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    overflow:hidden;
+    
+
+}
+.product-area::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.product-area::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+.product-area::-webkit-scrollbar-thumb{
+
+
+    border-radius:20px;
+
+}
+.products-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+    height: 50px;
+    /* background-color: red; */
+
+}
+
+.products-header h3{
+
+    color:white;
+
+    font-size:18px;
+
+}
+
+.products-header a{
+
+    color:#d9ff25;
+
+    text-decoration:none;
+
+}
+
+/* PRODUCTO CARD*/
+
+.products-grid{
+
+    margin-top:0px;
+
+    flex:1;
+
+    overflow-y:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:12px;
+
+    padding-right:6px;
+    padding: 4px 3px;
+   
+}
+
+.product-card{
+
+    background:#202a35;
+
+    border-radius:14px;
+
+    padding:4px;
+
+    border:2px solid transparent;
+
+    cursor:pointer;
+
+    transition:.25s;
+  
+
+}
+
+.product-card:hover{
+
+    border-color:#a8ff1f;
+
+    transform:translateY(-3px);
+
+}
+
+.product-card.active{
+
+    border-color:#d9ff25;
+
+}
+
+.product-card img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+.product-card span{
+
+    display:block;
+
+    margin-top:4px;
+
+    color:white;
+
+    text-align:center;
+
+    font-size:13px;
+
+}
+
+
+
+/* CENTRAL EDITOR */
+
+.editor-topbar{
+
+height:65px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 18px;
+
+background:#111820;
+
+border-bottom:1px solid #2d3540;
+
+}
+
+.editor-left,
+.editor-right{
+
+display:flex;
+
+gap:10px;
+
+}
+
+.editor-title{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:18px;
+
+font-weight:700;
+
+color:white;
+
+}
+
+.editor-title i{
+
+color:#c8ff18;
+
+font-size:22px;
+
+}
+
+.tool-btn{
+
+height:40px;
+
+padding:0 18px;
+
+background:#1d2732;
+
+border:1px solid #2d3642;
+
+border-radius:10px;
+
+color:white;
+
+cursor:pointer;
+
+transition:.25s;
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+}
+
+.tool-btn:hover{
+
+background:#2b3643;
+
+}
+
+.tool-btn.active{
+
+background:#c8ff18;
+
+color:#111;
+
+font-weight:700;
+
+}
+
+.editor-canvas{
+
+height:calc(100% - 65px);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+#threeCanvas{
+
+width:100%;
+
+height:100%;
+
+display:block;
+
+}
+
+/*====================================================
+EDITOR TOOLBAR
+====================================================*/
+
+.editor-toolbar{
+    flex-shrink:0;
+
+    height:72px;
+
+    background:#0f141a;
+
+    border-bottom:1px solid #2a323c;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 5px;
+
+}
+
+.toolbar-group{
+
+    display:flex;
+
+    gap:5px; 
+    /* espacio entre herramientas */
+
+}
+
+.toolbar-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.toolbar-btn{
+
+    width:50px;
+
+    height:50px;
+
+    background:transparent;
+
+    border:none;
+
+    border-radius:7px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:5px;
+
+    color:#979595;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.toolbar-btn i{
+
+    font-size:15px;
+     
+
+}
+
+.toolbar-btn span{
+
+    font-size:12px;
+
+}
+
+.toolbar-btn:hover{
+
+    background:#1a222c;
+
+}
+
+.toolbar-btn.active{
+
+    background:#202a34;
+
+    border:1px solid #c8ff18;
+
+    color:#c8ff18;
+
+}
+
+.toolbar-btn.view{
+
+    width:45px;
+
+    color:#c8ff18;
+
+    border:1px solid #2c3640;
+
+}
+
+.save-btn{
+
+    height:32px;
+
+    padding:0 5px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#c8ff18;
+
+    color:#111;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.save-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 0 20px rgba(200,255,24,.35);
+
+}
+
+
+/*====================================================
+AREA THREE
+====================================================*/
+
+.canvas-area{
+
+    position:relative;
+
+    flex:1;
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+}
+
+#threeCanvas{
+
+    width:100%;
+
+    height:100%;
+
+    display:block;
+
+}
+
+.floating-toolbar,
+.floating-views,
+.floating-properties{
+
+    position:absolute;
+
+}

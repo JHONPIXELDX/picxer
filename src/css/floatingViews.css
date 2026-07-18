@@ -1,0 +1,552 @@
+ing-views/*==================================================
+FLOATING VIEWS
+==================================================*/
+
+.floating-views{
+
+    position:absolute;
+
+    transform:scale(.70);
+     
+
+    width:550px;
+
+    /* background:#121820; */
+
+    border:1px solid #323d48;
+
+    border-radius:16px;
+
+    overflow:hidden;
+
+    z-index:50;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.45);
+
+    backdrop-filter:blur(18px);
+
+     
+
+    transition: left .08s linear,  top .08s linear,
+        width .20s, height .20s,
+        transform .20s;
+
+    user-select:none;
+     
+
+}
+
+
+
+/*==================================================
+HEADER
+==================================================*/
+
+.floating-views-header{
+
+    height:10px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0px 5px;
+
+    /* background:#171f28; */
+
+    cursor:move;
+
+}
+
+
+/*==================================================
+DOTS
+==================================================*/
+
+.floating-dots{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:5px;
+
+}
+
+.floating-dots i{
+
+    width:5px;
+
+    height:5px;
+
+    border-radius:50%;
+
+    background:#7f8b97;
+
+    transition:.25s;
+
+}
+
+.floating-views:hover .floating-dots i{
+
+    background:#c8ff18;
+
+    transform:scale(1.2);
+
+}
+
+
+/*==================================================
+BOTON MINIMIZAR
+==================================================*/
+
+.floating-toggle{
+
+    width:18px;
+
+    height:18px;
+
+    border:none;
+
+    background:none;
+
+    color:#8cff00;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    margin:0;
+
+}
+
+.floating-toggle:hover{
+
+    color:#d8ff23;
+
+}
+
+
+/*==================================================
+BODY
+==================================================*/
+
+.floating-views-body{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:0px 0px; 
+
+}
+
+
+/*==================================================
+ICONO
+==================================================*/
+
+.view-title{
+
+    width:55px;
+
+    height:48px;
+
+    border:none;
+
+    background:transparent;
+
+    color:#ffffff;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+}
+
+.view-title i{
+
+    font-size:15px;
+
+    margin-bottom:4px;
+
+}
+
+.view-title span{
+
+    font-size:9px;
+
+    font-weight:700;
+
+}
+
+
+/*==================================================
+BOTONES
+==================================================*/
+
+.views-buttons{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+.view-btn{
+
+    height:40px;
+
+    padding:0 10px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    background:#1a232d;
+
+    border:1px solid #2c3743;
+
+    border-radius:14px;
+
+    color:#9ea6af;
+
+    cursor:pointer;
+
+    transition:.20s;
+
+}
+
+.view-btn:hover{
+
+    background:#26313d;
+
+    border-color:#c8ff18;
+
+}
+
+.view-btn.active{
+
+    background:#2d3945;
+
+    color:#d8ff23;
+
+    border-color:#c8ff18;
+
+}
+
+.view-btn i{
+
+    font-size:12px;
+
+}
+
+.view-btn span{
+
+    font-size:10px;
+
+}
+
+
+/*==================================================
+MINIMIZADA
+==================================================*/
+
+.floating-views.minimized{
+
+    width:82px;
+
+    height:82px;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+/* Header igual que toolbar */
+
+.floating-views.minimized .floating-views-header{
+
+    height:22px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding-top:8px;
+
+    background:transparent;
+
+}
+
+
+/* mantener puntos */
+
+/*=========================
+DOTS EN MODO MINIMIZADO
+=========================*/
+
+.floating-views.minimized .floating-dots{
+
+    display:flex;
+
+    flex-direction:row;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:5px;
+
+    width:100%;
+
+    margin:30px;
+
+    line-height:normal;
+
+    color:transparent;
+
+}
+
+
+/* ocultar menos */
+
+.floating-views.minimized .floating-toggle{
+
+    display:none;
+
+}
+
+
+/* ocultar botones */
+
+.floating-views.minimized .views-buttons{
+
+    display:none;
+
+}
+
+
+/* centrar icono */
+.floating-views.minimized .floating-views-body{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:0;
+
+    margin-top:-29px;
+
+}
+
+
+/* icono ojo */
+
+.floating-views.minimized .view-title{
+
+    width:100%;
+
+    height:100%;
+
+}
+
+.floating-views.minimized .view-title i{
+
+    font-size:30px;
+
+    color:#bfff00;
+
+}
+
+.floating-views.minimized .view-title span{
+
+    display:none;
+
+}   
+
+
+/*==========================================
+SNAP FX
+==========================================*/
+
+.snap-line{
+
+    position:absolute;
+
+    pointer-events:none;
+
+    opacity:0;
+
+    z-index:99999;
+
+    background:#bfff00;
+
+    box-shadow:
+        0 0 8px #bfff00,
+        0 0 18px #bfff00,
+        0 0 35px #7cff00;
+
+}
+
+.snap-line.horizontal{
+
+    height:3px;
+
+    width:0;
+
+}
+
+.snap-line.vertical{
+
+    width:3px;
+
+    height:0;
+
+}
+
+/*----------------------------------*/
+
+.snap-line.show.horizontal{
+
+    animation:snapHorizontal .22s ease-out forwards;
+
+}
+
+.snap-line.show.vertical{
+
+    animation:snapVertical .22s ease-out forwards;
+
+}
+
+/*----------------------------------*/
+
+@keyframes snapHorizontal{
+
+    0%{
+
+        opacity:0;
+
+        width:0;
+
+    }
+
+    30%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        width:100%;
+
+    }
+
+}
+
+@keyframes snapVertical{
+
+    0%{
+
+        opacity:0;
+
+        height:0;
+
+    }
+
+    30%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        height:100%;
+
+    }
+
+}
+
+/*==========================================
+REBOTE PANEL
+==========================================*/
+.snap-bounce{
+
+    animation:snapGlow .25s ease;
+
+}
+
+@keyframes snapGlow{
+
+    0%{
+        box-shadow:0 0 0 rgba(191,255,0,0);
+    }
+
+    50%{
+        box-shadow:
+            0 0 12px rgba(191,255,0,.55),
+            0 0 24px rgba(191,255,0,.20);
+    }
+
+    100%{
+        box-shadow:0 15px 35px rgba(0,0,0,.45);
+    }
+
+}
+
+
+/* .snap-bounce{
+    animation:snapBounce .16s cubic-bezier(.22,1,.36,1);
+}
+
+@keyframes snapBounce{
+
+    0%{
+        transform:scale(.90);
+    }
+
+    35%{
+        transform:scale(.918);
+    }
+
+    70%{
+        transform:scale(.905);
+    }
+
+    100%{
+        transform:scale(.90);
+    }
+
+} */

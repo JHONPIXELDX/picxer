@@ -1,0 +1,125 @@
+.floating-window.minimized{
+
+    width:64px !important;
+    height:64px !important;
+
+    overflow:hidden;
+
+    transition:.28s cubic-bezier(.2,.9,.2,1);
+
+}
+
+.floating-window.minimized .floating-body{
+
+    display:none;
+
+}
+
+.floating-window.minimized .floating-header{
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+
+    border-radius:16px;
+
+}
+
+/*==========================================
+LOGO BOTÓN MINIMIZADO
+==========================================*/
+
+.floating-mini-logo{
+
+    width:30px;
+    height:30px;
+    object-fit:contain;
+    display:block;
+
+}
+
+.floating-mini-text{
+
+    display:none;
+
+}
+
+/*==========================================
+PROPERTIES MINIMIZADO
+==========================================*/
+
+#floatingProperties.minimized .floating-toggle{
+
+    width:64px;
+    height:64px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    gap:4px;
+
+}
+
+#floatingProperties.minimized .floating-mini-text{
+
+    display:block;
+
+    font-size:10px;
+
+    font-weight:700;
+
+    color:#ffffff;
+
+    letter-spacing:.5px;
+
+}
+
+.floating-properties-mini{
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    width:100%;
+    height:100%;
+
+}
+
+.floating-properties-mini img{
+
+    width:46px;
+
+    height:46px;
+
+    object-fit:contain;
+
+}
+
+#floatingProperties.minimized
+.floating-properties-header{
+
+    display:none;
+
+}
+
+#floatingProperties.minimized
+.properties-content{
+
+    display:none;
+
+}
+
+#floatingProperties.minimized
+.floating-properties-mini{
+
+    display:flex;
+
+}

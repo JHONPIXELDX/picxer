@@ -1,0 +1,513 @@
+/*==================================================
+FLOATING TOOLBAR
+==================================================*/
+
+.floating-toolbar {
+
+
+    position: absolute;
+
+    width: 72px;
+
+    background: #121820;
+
+    border: 1px solid #323d48;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    z-index: 50;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .45);
+
+    user-select: none;
+
+    transform: scale(.70);
+    transform-origin: top left;
+     padding-top:10px;
+
+    transition: left .08s linear, top .08s linear,
+        width .20s, height .20s,
+        transform .20s;
+
+}
+
+/*==================================================
+SIN TRANSICIÓN MIENTRAS SE ARRASTRA
+(evita el efecto "pegado"/lag durante el drag activo,
+la transición se restaura sola al soltar el mouse)
+==================================================*/
+
+.floating-toolbar.dragging,
+.floating-views.dragging,
+.floating-properties.dragging {
+
+    transition: none !important;
+
+}
+
+.floating-toolbar * {
+
+    user-select: none;
+
+    -webkit-user-select: none;
+
+}
+
+/*==================================================
+HEADER
+==================================================*/
+
+.toolbar-header {
+
+    height: 34px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 10px;
+
+    background: #171f28;
+
+    cursor: move;
+
+}
+
+/*==================================================
+DOTS
+==================================================*/
+
+.toolbar-dots {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+}
+
+.toolbar-dots i {
+
+    width: 5px;
+
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: #7f8b97;
+
+    transition: .25s;
+
+}
+
+.floating-toolbar:hover .toolbar-dots i {
+
+    background: #c8ff18;
+
+    transform: scale(1.2);
+
+}
+
+/*==================================================
+BOTON MINIMIZAR
+==================================================*/
+
+#minToolbar {
+
+    width: 18px;
+
+    height: 18px;
+
+    border: none;
+
+    background: none;
+
+    color: #8cff00;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+}
+
+#minToolbar:hover {
+
+    color: #d8ff23;
+
+}
+
+/*==================================================
+CUERPO
+==================================================*/
+
+.toolbar-body {
+
+    padding: 5px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+}
+
+/*==================================================
+ICONO MINI
+==================================================*/
+
+.toolbar-mini {
+
+    display: none;
+
+    width: 100%;
+
+    height: 100%;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+.toolbar-mini i {
+
+    font-size: 30px;
+
+    color: #bfff00;
+
+    transition: .20s;
+
+}
+
+.toolbar-mini:hover i {
+
+    transform: scale(1.08);
+
+}
+
+/*==================================================
+BOTONES
+==================================================*/
+
+.tool {
+
+    border: none;
+
+    background: #1a232d;
+
+    height: 58px;
+
+    border-radius: 14px;
+
+    color: #9ea6af;
+
+    cursor: pointer;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 6px;
+
+    transition: .20s;
+
+}
+
+.tool:hover {
+
+    background: #26313d;
+
+}
+
+.tool.active {
+
+    background: #2d3945;
+
+    color: #d8ff23;
+
+}
+
+.tool i {
+
+    font-size: 18px;
+
+}
+
+.tool span {
+
+    font-size: 11px;
+
+}
+
+/*==================================================
+SNAP
+==================================================*/
+
+#toolbarSnap {
+
+    position: absolute;
+
+    left: 20px;
+
+    top: 20px;
+
+    width: 95px;
+
+    height: 520px;
+
+    border: 2px dashed #c415ff;
+
+    border-radius: 18px;
+
+    pointer-events: none;
+
+    opacity: 0;
+
+    transition: .20s;
+
+    z-index: 49;
+
+}
+
+/*==================================================
+MINIMIZADA
+==================================================*/
+
+.floating-toolbar.minimized {
+
+    width: 82px;
+
+    height: 82px;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+/* Header pequeño arriba */
+
+.floating-toolbar.minimized .toolbar-header {
+
+    height: 26px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 6px 0 0;
+
+    background: transparent;
+
+}
+
+/* mantener los puntos */
+
+.floating-toolbar.minimized .toolbar-dots {
+
+    display: flex;
+
+}
+
+/* ocultar el botón menos */
+
+.floating-toolbar.minimized #minToolbar {
+
+    display: none;
+
+}
+
+/* ocultar herramientas */
+
+.floating-toolbar.minimized .tool {
+
+    display: none;
+
+}
+
+/* centrar el icono */
+
+.floating-toolbar.minimized .toolbar-body {
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 0;
+
+}
+
+/* mostrar icono bezier */
+
+.floating-toolbar.minimized .toolbar-mini {
+
+    display: flex;
+
+}
+
+.floating-toolbar.minimized .toolbar-mini i {
+
+    font-size: 30px;
+
+    color: #bfff00;
+
+}
+
+/*==========================================
+SNAP FX
+==========================================*/
+
+.snap-line {
+
+    position: absolute;
+
+    pointer-events: none;
+
+    opacity: 0;
+
+    z-index: 99999;
+
+    background: #bfff00;
+
+    box-shadow:
+        0 0 8px #bfff00,
+        0 0 18px #bfff00,
+        0 0 35px #7cff00;
+
+}
+
+.snap-line.horizontal {
+
+    height: 3px;
+
+    width: 0;
+
+}
+
+.snap-line.vertical {
+
+    width: 3px;
+
+    height: 0;
+
+}
+
+/*----------------------------------*/
+
+.snap-line.show.horizontal {
+
+    animation: snapHorizontal .22s ease-out forwards;
+
+}
+
+.snap-line.show.vertical {
+
+    animation: snapVertical .22s ease-out forwards;
+
+}
+
+/*----------------------------------*/
+
+@keyframes snapHorizontal {
+
+    0% {
+
+        opacity: 0;
+
+        width: 0;
+
+    }
+
+    30% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        opacity: 0;
+
+        width: 100%;
+
+    }
+
+}
+
+@keyframes snapVertical {
+
+    0% {
+
+        opacity: 0;
+
+        height: 0;
+
+    }
+
+    30% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        opacity: 0;
+
+        height: 100%;
+
+    }
+
+}
+
+/*==========================================
+REBOTE PANEL
+==========================================*/
+
+.snap-bounce {
+
+    animation: snapBounce .22s ease;
+
+}
+
+@keyframes snapBounce {
+
+    0% {
+        transform: translate(0, 0) scale(.70);
+    }
+
+    40% {
+        transform: translate(-4px, -4px) scale(.70);
+    }
+
+    70% {
+        transform: translate(2px, 2px) scale(.70);
+    }
+
+    100% {
+        transform: translate(0, 0) scale(.70);
+    }
+
+}

@@ -1,0 +1,428 @@
+[
+    {
+        "id":"fox-racing",
+
+        "name":"Fox Racing",
+
+        "image":"/assets/designs/thumbnails/fox-racing.webp",
+
+        "file":"fox-racing.ai",
+
+        "category":"Motocross",
+
+        "description":"Diseño deportivo",
+
+        "tags":[
+            "fox",
+            "racing",
+            "motocross",
+            "bike"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+
+    {
+        "id":"no-limits",
+
+        "name":"No Limits",
+
+        "image":"/assets/designs/thumbnails/no-limits.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"Texto deportivo",
+
+        "tags":[
+            "limit",
+            "limits",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+
+    {
+        "id":"dx-logo-2",
+
+        "name":"Logo DX Picxer",
+
+        "image":"/assets/designs/thumbnails/dx-logo-2.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"Texto deportivo",
+
+        "tags":[
+            "DX",
+            "Picxer",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+
+    {
+        "id":"dx-logo",
+
+        "name":"Logo DX",
+
+        "image":"/assets/designs/thumbnails/dx-logo.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"Logo DX sport",
+
+        "tags":[
+            "DX",
+            "Picxer",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+    {
+        "id":"no-limit-dx",
+
+        "name":"Logo no limit",
+
+        "image":"/assets/designs/thumbnails/no-limit-dx.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"No limit ray",
+
+        "tags":[
+            "Logo",
+            "no limit",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+    {
+        "id":"no-limits-tank",
+
+        "name":"Logo no limit",
+
+        "image":"/assets/designs/thumbnails/no-limits-tank.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"No limit Tank",
+
+        "tags":[
+            "Logo",
+            "no limit tank",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+    {
+        "id":"fox-racing",
+
+        "name":"Fox Racing",
+
+        "image":"/assets/designs/thumbnails/fox-racing.webp",
+
+        "file":"fox-racing.ai",
+
+        "category":"Motocross",
+
+        "description":"Diseño deportivo",
+
+        "tags":[
+            "fox",
+            "racing",
+            "motocross",
+            "bike"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+
+    {
+        "id":"no-limits",
+
+        "name":"No Limits",
+
+        "image":"/assets/designs/thumbnails/no-limits.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"Texto deportivo",
+
+        "tags":[
+            "limit",
+            "limits",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+
+    {
+        "id":"dx-logo-2",
+
+        "name":"Logo DX Picxer",
+
+        "image":"/assets/designs/thumbnails/dx-logo-2.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"Texto deportivo",
+
+        "tags":[
+            "DX",
+            "Picxer",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+
+    {
+        "id":"dx-logo",
+
+        "name":"Logo DX",
+
+        "image":"/assets/designs/thumbnails/dx-logo.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"Logo DX sport",
+
+        "tags":[
+            "DX",
+            "Picxer",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+    {
+        "id":"no-limit-dx",
+
+        "name":"Logo no limit",
+
+        "image":"/assets/designs/thumbnails/no-limit-dx.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"No limit ray",
+
+        "tags":[
+            "Logo",
+            "no limit",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+    {
+        "id":"no-limits-tank",
+
+        "name":"Logo no limit",
+
+        "image":"/assets/designs/thumbnails/no-limits-tank.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"No limit Tank",
+
+        "tags":[
+            "Logo",
+            "no limit tank",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+    {
+        "id":"fox-racing",
+
+        "name":"Fox Racing",
+
+        "image":"/assets/designs/thumbnails/fox-racing.webp",
+
+        "file":"fox-racing.ai",
+
+        "category":"Motocross",
+
+        "description":"Diseño deportivo",
+
+        "tags":[
+            "fox",
+            "racing",
+            "motocross",
+            "bike"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+
+    {
+        "id":"no-limits",
+
+        "name":"No Limits",
+
+        "image":"/assets/designs/thumbnails/no-limits.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"Texto deportivo",
+
+        "tags":[
+            "limit",
+            "limits",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+
+    {
+        "id":"dx-logo-2",
+
+        "name":"Logo DX Picxer",
+
+        "image":"/assets/designs/thumbnails/dx-logo-2.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"Texto deportivo",
+
+        "tags":[
+            "DX",
+            "Picxer",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+
+    {
+        "id":"dx-logo",
+
+        "name":"Logo DX",
+
+        "image":"/assets/designs/thumbnails/dx-logo.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"Logo DX sport",
+
+        "tags":[
+            "DX",
+            "Picxer",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+    {
+        "id":"no-limit-dx",
+
+        "name":"Logo no limit",
+
+        "image":"/assets/designs/thumbnails/no-limit-dx.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"No limit ray",
+
+        "tags":[
+            "Logo",
+            "no limit",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    },
+    {
+        "id":"no-limits-tank",
+
+        "name":"Logo no limit",
+
+        "image":"/assets/designs/thumbnails/no-limits-tank.webp",
+
+        "file":"no-limits.ai",
+
+        "category":"Typography",
+
+        "description":"No limit Tank",
+
+        "tags":[
+            "Logo",
+            "no limit tank",
+            "texto"
+        ],
+
+        "favorite":false,
+
+        "premium":false
+    }
+]
